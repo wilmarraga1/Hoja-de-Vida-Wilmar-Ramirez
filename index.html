@@ -4,621 +4,959 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
-        integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA=="
+    <meta name="description" content="Hoja de vida y portafolio profesional de Wilmar Ramírez — Desarrollador de Software y estudiante de Ingeniería de Software en Bello, Antioquia, Colombia.">
+    <title>Wilmar Ramírez | Desarrollador de Software</title>
+
+    <!-- Google Fonts: Space Grotesk (Display), Inter (Body), JetBrains Mono (Tech/HUD) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+        integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
         crossorigin="anonymous" referrerpolicy="no-referrer" />
+
     <link rel="stylesheet" href="estilos.css">
-    
-    <title>CV WILMAR RAMIREZ</title>
 </head>
 
 <body>
-    <section class="inicio" id="inicio">
-        <div class="contenido-seccion">
-            <header>
-                <div class="nav-bar" onclick="mostrarOcultarMenu()">
+    <!-- Canvas sutil de red neuronal / constelación tecnológica -->
+    <canvas id="bg-canvas" aria-hidden="true"></canvas>
+    <div class="ambient-glow ambient-glow-1" aria-hidden="true"></div>
+    <div class="ambient-glow ambient-glow-2" aria-hidden="true"></div>
+
+    <!-- Barra de progreso de lectura -->
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+    <!-- Navegación fija glassmorphism -->
+    <header class="site-header" id="site-header">
+        <div class="container header-inner">
+            <a href="#inicio" class="brand" aria-label="Inicio - Wilmar Ramírez">
+                <span class="brand-mark">W<span class="accent">R</span></span>
+                <span class="brand-meta">
+                    <span class="brand-name">WILMAR RAMÍREZ</span>
+                    <span class="brand-sub"><span class="status-dot"></span>DEV // BELLO, CO</span>
+                </span>
+            </a>
+
+            <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+                <a href="#inicio" class="nav-link active">Inicio</a>
+                <a href="#sobremi" class="nav-link">Perfil</a>
+                <a href="#habilidades" class="nav-link">Stack</a>
+                <a href="#proyectos" class="nav-link">Proyectos</a>
+                <a href="#resumen" class="nav-link">Trayectoria</a>
+                <a href="#certificaciones" class="nav-link">Diplomas</a>
+                <a href="#contacto" class="nav-link">Contacto</a>
+            </nav>
+
+            <div class="header-actions">
+                <button type="button" class="btn btn-outline btn-sm print-btn" id="btn-print" title="Imprimir o guardar como PDF">
+                    <i class="fa-solid fa-file-arrow-down"></i>
+                    <span>PDF</span>
+                </button>
+                <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="main-nav">
                     <i class="fa-solid fa-bars"></i>
-                </div>
-                <nav id="nav" class="nav">
-                    <a href="#inicio">Inicio</a>
-                    <a href="#sobremi">Sobre mi</a>
-                    <a href="#habilidades">Habilidades</a>
-                    <a href="#proyectos">Proyectos</a>
-                    <a href="#resumen">Resumen</a>
-                    <a href="#contacto">Contacto</a>
-                </nav>
-                <div class="logo">
-                    W<span class="color">R</span>
-                </div>
-            </header>
-            <div class="info">
-                <h1>WILMAR RAMÍREZ</h1>
-                <H2>CODIFICADOR , DESARROLLADOR DE SOFTWARE</H2>
-                <div class="redes">
-                    <a href="https://api.whatsapp.com/send?phone=3128647085" target="_blank"><i class="fa-brands fa-whatsapp fa-fade fa-xl"></i>
-                    <a href="https://www.linkedin.com/in/wilmar-alonso-ramirez-garcia/" target="_blank"><i class="fa-brands fa-linkedin fa-beat fa-xl"></i></a>
-                    <a href="https:twitter.com/wilmarraga" target="_blank"><i class="fa-brands fa-twitter fa-flip fa-xl"></i></a>
-                    <a href="https:facebook.com/wilmar.ramirez.14289/" target="_blank"><i class="fa-brands fa-square-facebook fa-bounce fa-xl"></i></a>
-                    <a href="https:instagram.com/wilmarramirez14289/" target="_blank"><i class="fa-brands fa-instagram fa-fade fa-xl"></i></a>
-                    <a href="https:youtube.com" target="_blank"><i class="fa-brands fa-youtube fa-beat fa-xl"></i></a>
-                    <a href="https://github.com/wilmarraga1" target="_blank"><i class="fa-brands fa-github fa-flip fa-xl "></i></a>
-                    <a href="https://discord.com//channels/@me" target="_blank"><i class="fa-brands fa-discord fa-bounce fa-xl"></i></a>
-                    <a href="https://www.tiktok.com/@wilmarraga" target="_blank"><i class="fa-brands fa-tiktok fa-fade fa-xl"></i></a>
-                    
-                </div>
-            </div>
-            <div class="foto">
-                <img src="./image/fotoenparis.jpg" alt="">
-               
-            </div>
-
-            
-           
-               
+                </button>
             </div>
         </div>
-    </section>
-    <section class="sobremi" id="sobremi">
-        <div class="contenido-seccion">
-            <h2 class="titulo-seccion">Sobre Mi</h2>
-            <h3>Detalles Personales</h3>
-            <p class="especial">Me dedico a estudiar Desarrollo de Software</p>
-            <p>"Habilidades técnicas sólidas combinadas con una mentalidad creativa, buscando constantemente formas de mejorar y optimizar los productos."</p>
-            <div class="fila">
-                <div class="col">
-                    <i class="fa-solid fa-user"></i>
-                    <span class="titulo-detalle">Perfil</span>
-                    <p>"Tecnico laboral en desarrollo de software y un fuerte deseo de aprender y crecer en el campo de la informatica. Motivado para aportar mis conocimientos y habilidades a proyectos desafiantes."</p>
+    </header>
+
+    <main>
+        <!-- HERO / INICIO -->
+        <section class="hero section" id="inicio">
+            <div class="container hero-grid">
+                <div class="hero-content reveal">
+                    <div class="status-pill">
+                        <span class="status-dot pulse"></span>
+                        <span>Disponible para proyectos y oportunidades Tech</span>
+                    </div>
+
+                    <h1 class="hero-title">
+                        Wilmar <span class="gradient-text">Ramírez</span>
+                    </h1>
+
+                    <div class="hero-role">
+                        <span class="mono-prefix">&gt;_</span>
+                        <span class="role-static">Desarrollador de Software · </span>
+                        <span class="role-dynamic" id="typing-role" aria-live="polite">Frontend &amp; React</span><span class="cursor" aria-hidden="true">|</span>
+                    </div>
+
+                    <p class="hero-summary">
+                        Técnico Laboral en Desarrollo de Software (<strong>CESDE &amp; Platzi</strong>) y estudiante de
+                        <strong>Ingeniería de Software en IU Bello</strong>. Combino habilidades técnicas modernas con más de
+                        <strong>10 años de disciplina operativa y control de inventarios</strong> en la industria para crear
+                        soluciones digitales prácticas, claras y orientadas a resultados reales.
+                    </p>
+
+                    <div class="hero-cta">
+                        <a href="#proyectos" class="btn btn-primary">
+                            <i class="fa-solid fa-rocket"></i>
+                            <span>Ver Proyectos</span>
+                        </a>
+                        <a href="#contacto" class="btn btn-glass">
+                            <i class="fa-solid fa-paper-plane"></i>
+                            <span>Contactar</span>
+                        </a>
+                        <button type="button" class="btn btn-outline print-btn-hero" id="btn-print-hero">
+                            <i class="fa-solid fa-print"></i>
+                            <span>Exportar CV</span>
+                        </button>
+                    </div>
+
+                    <div class="social-row" aria-label="Redes y perfiles profesionales">
+                        <a href="https://www.linkedin.com/in/wilmar-alonso-ramirez-garcia/" target="_blank" rel="noopener noreferrer" class="social-link" title="LinkedIn" aria-label="LinkedIn">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://github.com/wilmarraga1" target="_blank" rel="noopener noreferrer" class="social-link" title="GitHub" aria-label="GitHub">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                        <a href="https://api.whatsapp.com/send?phone=573128647085" target="_blank" rel="noopener noreferrer" class="social-link" title="WhatsApp" aria-label="WhatsApp">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                        <a href="https://twitter.com/wilmarraga" target="_blank" rel="noopener noreferrer" class="social-link" title="X / Twitter" aria-label="X / Twitter">
+                            <i class="fa-brands fa-x-twitter"></i>
+                        </a>
+                        <a href="https://instagram.com/wilmarramirez14289/" target="_blank" rel="noopener noreferrer" class="social-link" title="Instagram" aria-label="Instagram">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="https://www.tiktok.com/@wilmarraga" target="_blank" rel="noopener noreferrer" class="social-link" title="TikTok" aria-label="TikTok">
+                            <i class="fa-brands fa-tiktok"></i>
+                        </a>
+                        <a href="https://facebook.com/wilmar.ramirez.14289/" target="_blank" rel="noopener noreferrer" class="social-link" title="Facebook" aria-label="Facebook">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="social-link" title="YouTube" aria-label="YouTube">
+                            <i class="fa-brands fa-youtube"></i>
+                        </a>
+                        <a href="https://discord.com/channels/@me" target="_blank" rel="noopener noreferrer" class="social-link" title="Discord" aria-label="Discord">
+                            <i class="fa-brands fa-discord"></i>
+                        </a>
+                    </div>
                 </div>
 
-                <div class="col">
-                    <i class="fa-solid fa-location-pin"></i>
-                    <span class="titulo-detalle">Ubicacion</span>
-                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3965.3440630901528!2d-75.56504822514417!3d6.349478893640382!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e442fb82bcc7daf%3A0x1bf8e0fb4d710386!2sCl.%2070%20%2358-80%2C%20Ducado%2C%20Bello%2C%20Antioquia!5e0!3m2!1ses!2sco!4v1694299331090!5m2!1ses!2sco" allowfullscreen="" frameborder="0" style="border: 0;"></iframe>
-                    <p>Bello (Antioquia) Colombia</p>
-                </div>
-                <div class="col">
-                    <i class="fa-solid fa-flag"></i>
-                    <span class="titulo-detalle">Intereses</span>
-                    <p>"Mi interés por la tecnología me ha llevado a explorar la programación y a desarrollar habilidades en el campo de la informática. La música es una parte importante de mi vida. Toco la guitarra y el piano .Soy un aficionado al cine y me encanta descubrir películas independientes y participar en debates sobre cine ,me encanta viajar y conocer diferentes culturas del mundo."</p>
+                <!-- Tarjeta de retrato futurista con marco HUD -->
+                <div class="hero-visual reveal">
+                    <div class="portrait-card glass-card">
+                        <div class="hud-corner top-left" aria-hidden="true"></div>
+                        <div class="hud-corner top-right" aria-hidden="true"></div>
+                        <div class="hud-corner bottom-left" aria-hidden="true"></div>
+                        <div class="hud-corner bottom-right" aria-hidden="true"></div>
+
+                        <div class="portrait-header">
+                            <span class="mono-tag">ID // WR-2026</span>
+                            <span class="mono-tag live"><i class="fa-solid fa-circle"></i> ONLINE</span>
+                        </div>
+
+                        <div class="portrait-frame">
+                            <img src="./image/fotoenparis.jpg" alt="Fotografía de Wilmar Ramírez" class="portrait-img">
+                            <div class="portrait-scanline" aria-hidden="true"></div>
+                        </div>
+
+                        <div class="portrait-metrics">
+                            <div class="metric-item">
+                                <span class="metric-value">4.9</span>
+                                <span class="metric-label">Promedio CESDE</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-value">25+</span>
+                                <span class="metric-label">Certificaciones</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-value">10+</span>
+                                <span class="metric-label">Años Exp. Ind.</span>
+                            </div>
+                        </div>
+
+                        <div class="portrait-footer">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                            <span>Ing. de Software · IU Bello (En curso)</span>
+                        </div>
+                    </div>
                 </div>
             </div>
+        </section>
+
+        <!-- SOBRE MÍ / PERFIL -->
+        <section class="section" id="sobremi">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-kicker">01 // PERFIL PROFESIONAL</span>
+                    <h2 class="section-title">Sobre Mí</h2>
+                    <p class="section-subtitle">
+                        Habilidades técnicas sólidas combinadas con mentalidad creativa y enfoque práctico para mejorar y optimizar productos digitales.
+                    </p>
+                </div>
+
+                <div class="bento-grid">
+                    <article class="glass-card bento-card bento-large reveal">
+                        <div class="card-icon">
+                            <i class="fa-solid fa-user-astronaut"></i>
+                        </div>
+                        <h3>Perfil y Propuesta de Valor</h3>
+                        <p>
+                            Soy <strong>Técnico Laboral en Desarrollo de Software</strong> y actualmente curso
+                            <strong>Ingeniería de Software en la IU Bello</strong>, con enfoque en arquitectura de sistemas,
+                            ciencia de datos e inteligencia artificial, ciberseguridad y calidad del software.
+                        </p>
+                        <p>
+                            Mi trayectoria previa de más de una década en empresas industriales como <strong>Industrias Haceb</strong>
+                            y <strong>C.I. Colauto</strong> me formó en control de inventarios, precisión operativa y trabajo en equipo.
+                            Hoy traduzco esa experiencia real en aplicaciones web útiles, intuitivas y bien estructuradas.
+                        </p>
+                        <div class="profile-highlights">
+                            <span class="chip"><i class="fa-solid fa-check"></i> Resolución de problemas reales</span>
+                            <span class="chip"><i class="fa-solid fa-check"></i> Aprendizaje continuo</span>
+                            <span class="chip"><i class="fa-solid fa-check"></i> Orientado a calidad</span>
+                        </div>
+                    </article>
+
+                    <article class="glass-card bento-card reveal">
+                        <div class="card-icon">
+                            <i class="fa-solid fa-compass"></i>
+                        </div>
+                        <h3>Intereses &amp; Cultura</h3>
+                        <p>
+                            Mi pasión por la tecnología me impulsa a explorar constantemente el desarrollo de software y nuevas herramientas.
+                            Fuera del código, la música ocupa un lugar especial en mi vida: toco la <strong>guitarra y el piano</strong>.
+                            También disfruto el <strong>cine independiente</strong>, los debates cinematográficos y <strong>viajar</strong>
+                            para descubrir nuevas culturas alrededor del mundo.
+                        </p>
+                        <div class="interest-tags">
+                            <span class="mini-tag"><i class="fa-solid fa-code"></i> Tecnología</span>
+                            <span class="mini-tag"><i class="fa-solid fa-guitar"></i> Guitarra &amp; Piano</span>
+                            <span class="mini-tag"><i class="fa-solid fa-film"></i> Cine</span>
+                            <span class="mini-tag"><i class="fa-solid fa-earth-americas"></i> Viajes</span>
+                        </div>
+                    </article>
+
+                    <article class="glass-card bento-card bento-map reveal">
+                        <div class="map-header">
+                            <div class="card-icon">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <h3>Ubicación</h3>
+                                <p class="location-text">Bello, Antioquia — Colombia</p>
+                            </div>
+                        </div>
+                        <div class="map-wrapper">
+                            <iframe
+                                title="Ubicación de Wilmar Ramírez en Bello, Antioquia, Colombia"
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3965.3440630901528!2d-75.56504822514417!3d6.349478893640382!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e442fb82bcc7daf%3A0x1bf8e0fb4d710386!2sCl.%2070%20%2358-80%2C%20Ducado%2C%20Bello%2C%20Antioquia!5e0!3m2!1ses!2sco!4v1694299331090!5m2!1ses!2sco"
+                                loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"
+                                allowfullscreen></iframe>
+                        </div>
+                        <span class="mono-coords">6.3495° N, 75.5650° W · Remoto / Presencial</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- HABILIDADES Y STACK TECNOLÓGICO -->
+        <section class="section" id="habilidades">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-kicker">02 // STACK TECNOLÓGICO</span>
+                    <h2 class="section-title">Habilidades Técnicas</h2>
+                    <p class="section-subtitle">
+                        Tecnologías y fundamentos aplicados en proyectos web, móviles y análisis de datos.
+                    </p>
+                </div>
+
+                <!-- Título destacado -->
+                <div class="featured-credential glass-card reveal">
+                    <div class="featured-credential-info">
+                        <span class="mono-tag">TÍTULO DESTACADO · CESDE &amp; PLATZI</span>
+                        <h3>Asistente / Técnico Laboral en Desarrollo de Software</h3>
+                        <p>Formación integral en desarrollo web frontend, programación orientada a lógica, entornos móviles Android y Python.</p>
+                        <div class="tech-icons-strip">
+                            <span title="HTML5"><i class="fa-brands fa-html5"></i> HTML5</span>
+                            <span title="CSS3"><i class="fa-brands fa-css3-alt"></i> CSS3</span>
+                            <span title="JavaScript"><i class="fa-brands fa-js"></i> JavaScript</span>
+                            <span title="React"><i class="fa-brands fa-react"></i> React</span>
+                            <span title="Python"><i class="fa-brands fa-python"></i> Python</span>
+                            <span title="Android"><i class="fa-brands fa-android"></i> Android</span>
+                        </div>
+                    </div>
+                    <div class="featured-credential-action">
+                        <a href="./image/DiplomaDesarroloDeSoftware.jpg" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                            <i class="fa-solid fa-award"></i>
+                            <span>Ver Diploma</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Matriz de habilidades -->
+                <div class="skills-grid">
+                    <div class="glass-card skill-group reveal">
+                        <div class="skill-group-header">
+                            <i class="fa-solid fa-layer-group"></i>
+                            <h3>Frontend &amp; Interfaces</h3>
+                        </div>
+
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <div class="skill-meta">
+                                    <span><i class="fa-brands fa-html5"></i> HTML5 &amp; Semántica</span>
+                                    <span class="skill-level">Avanzado</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-fill" data-width="92"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-meta">
+                                    <span><i class="fa-brands fa-css3-alt"></i> CSS3, Grid &amp; Mobile First</span>
+                                    <span class="skill-level">Avanzado</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-meta">
+                                    <span><i class="fa-brands fa-js"></i> JavaScript (ES6+)</span>
+                                    <span class="skill-level">Intermedio-Alto</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-meta">
+                                    <span><i class="fa-brands fa-react"></i> React.js, Vite &amp; Tailwind CSS</span>
+                                    <span class="skill-level">Intermedio</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="glass-card skill-group reveal">
+                        <div class="skill-group-header">
+                            <i class="fa-solid fa-microchip"></i>
+                            <h3>Backend, Datos &amp; Móvil</h3>
+                        </div>
+
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <div class="skill-meta">
+                                    <span><i class="fa-brands fa-python"></i> Python, Pandas &amp; NumPy</span>
+                                    <span class="skill-level">Intermedio</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-fill" data-width="76"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-meta">
+                                    <span><i class="fa-brands fa-android"></i> Kotlin &amp; Android Studio</span>
+                                    <span class="skill-level">Intermedio</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-fill" data-width="72"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-meta">
+                                    <span><i class="fa-brands fa-php"></i> PHP &amp; Fundamentos Web</span>
+                                    <span class="skill-level">Base Sólida</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-fill" data-width="68"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-meta">
+                                    <span><i class="fa-solid fa-terminal"></i> C++ &amp; Pensamiento Lógico</span>
+                                    <span class="skill-level">Base Sólida</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROYECTOS REALES -->
+        <section class="section" id="proyectos">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-kicker">03 // PORTAFOLIO DESPLEGADO</span>
+                    <h2 class="section-title">Proyectos Reales</h2>
+                    <p class="section-subtitle">
+                        Aplicaciones funcionales publicadas en producción, enfocadas en resolver necesidades prácticas de gestión y comercio.
+                    </p>
+                </div>
+
+                <div class="projects-grid">
+                    <article class="glass-card project-card reveal">
+                        <div class="project-top">
+                            <div class="project-icon"><i class="fa-solid fa-boxes-stacked"></i></div>
+                            <span class="live-badge"><span class="status-dot"></span> En línea</span>
+                        </div>
+                        <h3>Sistema de Inventario</h3>
+                        <p>
+                            Aplicación web para control de existencias, registro de entradas/salidas y exportación de reportes compatibles con Excel.
+                        </p>
+                        <div class="project-tags">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                            <span>Excel</span>
+                        </div>
+                        <a href="https://inventarionivel16s.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-link">
+                            <span>Explorar aplicación</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </article>
+
+                    <article class="glass-card project-card reveal">
+                        <div class="project-top">
+                            <div class="project-icon"><i class="fa-solid fa-cart-shopping"></i></div>
+                            <span class="live-badge"><span class="status-dot"></span> En línea</span>
+                        </div>
+                        <h3>Tienda Online</h3>
+                        <p>
+                            Experiencia de comercio electrónico con catálogo interactivo, visualización de productos y flujo ágil de compra.
+                        </p>
+                        <div class="project-tags">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                            <span>UI/UX</span>
+                        </div>
+                        <a href="https://tiendaejemplo1.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-link">
+                            <span>Explorar aplicación</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </article>
+
+                    <article class="glass-card project-card reveal">
+                        <div class="project-top">
+                            <div class="project-icon"><i class="fa-solid fa-database"></i></div>
+                            <span class="live-badge"><span class="status-dot"></span> En línea</span>
+                        </div>
+                        <h3>Registro Aleatorio</h3>
+                        <p>
+                            Herramienta web para generación, registro estructurado y exportación de datos con soporte de base de datos y hojas de cálculo.
+                        </p>
+                        <div class="project-tags">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                            <span>Base de Datos</span>
+                            <span>Excel</span>
+                        </div>
+                        <a href="https://registroaleatoriodieciceis.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-link">
+                            <span>Explorar aplicación</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </article>
+
+                    <article class="glass-card project-card reveal">
+                        <div class="project-top">
+                            <div class="project-icon"><i class="fa-solid fa-coins"></i></div>
+                            <span class="live-badge"><span class="status-dot"></span> En línea</span>
+                        </div>
+                        <h3>Convertidor de Monedas</h3>
+                        <p>
+                            Aplicación ligera y responsiva para cálculo rápido y conversión precisa entre diferentes divisas.
+                        </p>
+                        <div class="project-tags">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <a href="https://convertidormonedaswilmar.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-link">
+                            <span>Explorar aplicación</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </article>
+
+                    <article class="glass-card project-card reveal">
+                        <div class="project-top">
+                            <div class="project-icon"><i class="fa-solid fa-utensils"></i></div>
+                            <span class="live-badge"><span class="status-dot"></span> En línea</span>
+                        </div>
+                        <h3>Gestión de Restaurante</h3>
+                        <p>
+                            Plataforma web interactiva diseñada para apoyar la administración, carta y gestión operativa de un restaurante.
+                        </p>
+                        <div class="project-tags">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <a href="https://restaurantetugestion.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-link">
+                            <span>Explorar aplicación</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- TRAYECTORIA: EDUCACIÓN Y EXPERIENCIA -->
+        <section class="section" id="resumen">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-kicker">04 // TRAYECTORIA</span>
+                    <h2 class="section-title">Formación y Experiencia</h2>
+                    <p class="section-subtitle">
+                        Evolución académica en ingeniería de software respaldada por una trayectoria laboral sólida y verificable.
+                    </p>
+                </div>
+
+                <div class="timeline-grid">
+                    <!-- Columna Educación -->
+                    <div class="timeline-col reveal">
+                        <div class="timeline-col-header">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                            <h3>Educación</h3>
+                        </div>
+
+                        <div class="timeline">
+                            <article class="timeline-item glass-card">
+                                <span class="timeline-node" aria-hidden="true"></span>
+                                <div class="timeline-meta">
+                                    <span class="timeline-date">2026 — En proceso</span>
+                                    <span class="timeline-badge active">En curso</span>
+                                </div>
+                                <h4>Ingeniería de Software</h4>
+                                <p class="timeline-org">Institución Universitaria de Bello (IU Bello)</p>
+                                <p class="timeline-desc">
+                                    Formación profesional en ingeniería y desarrollo de software, arquitectura de sistemas y
+                                    soluciones tecnológicas, ciencia de datos e inteligencia artificial, ciberseguridad, calidad
+                                    del software, docencia e investigación aplicada.
+                                </p>
+                            </article>
+
+                            <article class="timeline-item glass-card">
+                                <span class="timeline-node" aria-hidden="true"></span>
+                                <div class="timeline-meta">
+                                    <span class="timeline-date">2024 — Finalizado</span>
+                                    <span class="timeline-badge">Promedio 4.9</span>
+                                </div>
+                                <h4>Técnico Laboral en Desarrollo de Software</h4>
+                                <p class="timeline-org">CESDE &amp; Platzi</p>
+                                <p class="timeline-desc">
+                                    Formación práctica en desarrollo web, lógica de programación, interfaces modernas y
+                                    construcción de aplicaciones enfocadas en retos reales de la industria tecnológica.
+                                </p>
+                            </article>
+
+                            <article class="timeline-item glass-card">
+                                <span class="timeline-node" aria-hidden="true"></span>
+                                <div class="timeline-meta">
+                                    <span class="timeline-date">1993 — 1999</span>
+                                    <span class="timeline-badge">8.0 PG</span>
+                                </div>
+                                <h4>Bachiller Académico</h4>
+                                <p class="timeline-org">Colegio Santa Catalina · Bello (Antioquia)</p>
+                                <p class="timeline-desc">
+                                    Bachiller académico con énfasis en Artes Gráficas y Artes Aplicadas, base de mi sensibilidad
+                                    visual y atención al detalle en el diseño de interfaces.
+                                </p>
+                            </article>
+                        </div>
+                    </div>
+
+                    <!-- Columna Experiencia -->
+                    <div class="timeline-col reveal">
+                        <div class="timeline-col-header">
+                            <i class="fa-solid fa-briefcase"></i>
+                            <h3>Experiencia Laboral</h3>
+                        </div>
+
+                        <div class="timeline">
+                            <article class="timeline-item glass-card">
+                                <span class="timeline-node" aria-hidden="true"></span>
+                                <div class="timeline-meta">
+                                    <span class="timeline-date">6 Años de experiencia</span>
+                                    <span class="timeline-badge">Logística &amp; Operación</span>
+                                </div>
+                                <h4>Operario de Almacén y Montacarguista</h4>
+                                <p class="timeline-org">Industrias Haceb</p>
+                                <p class="timeline-desc">
+                                    Recepción, organización y almacenamiento de materias primas utilizando montacargas,
+                                    elevador y estibadores eléctricos. Ejecución de operaciones logísticas críticas como
+                                    reempaque, abastecimiento y control de flujos en planta.
+                                </p>
+                            </article>
+
+                            <article class="timeline-item glass-card">
+                                <span class="timeline-node" aria-hidden="true"></span>
+                                <div class="timeline-meta">
+                                    <span class="timeline-date">4 Años de experiencia</span>
+                                    <span class="timeline-badge">Inventarios &amp; Ensamble</span>
+                                </div>
+                                <h4>Ensamblador, Auxiliar de Inventarios y Almacenista</h4>
+                                <p class="timeline-org">C.I. Colauto</p>
+                                <p class="timeline-desc">
+                                    Ensamble de autopartes automotrices, almacenamiento de materias primas para la elaboración
+                                    de componentes de carros y motos, manejo y cuidado riguroso de inventarios de la compañía y
+                                    apoyo operativo con montacargas.
+                                </p>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CERTIFICACIONES Y DIPLOMAS -->
+        <section class="section" id="certificaciones">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-kicker">05 // CREDENCIALES VERIFICABLES</span>
+                    <h2 class="section-title">Certificaciones y Diplomas</h2>
+                    <p class="section-subtitle">
+                        Formación continua respaldada con diplomas descargables en desarrollo web, programación, datos, móvil e inglés.
+                    </p>
+                </div>
+
+                <!-- Filtros interactivos -->
+                <div class="cert-controls reveal">
+                    <div class="filter-tabs" role="tablist" aria-label="Filtrar certificaciones por categoría">
+                        <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">
+                            Todos <span class="count" id="count-all">25</span>
+                        </button>
+                        <button type="button" class="filter-btn" data-filter="web" role="tab" aria-selected="false">
+                            Frontend &amp; Web
+                        </button>
+                        <button type="button" class="filter-btn" data-filter="prog" role="tab" aria-selected="false">
+                            Programación &amp; Datos
+                        </button>
+                        <button type="button" class="filter-btn" data-filter="mobile" role="tab" aria-selected="false">
+                            Móvil &amp; Entorno
+                        </button>
+                        <button type="button" class="filter-btn" data-filter="english" role="tab" aria-selected="false">
+                            Inglés
+                        </button>
+                    </div>
+                </div>
+
+                <div class="cert-grid" id="cert-grid">
+                    <!-- Frontend & Web -->
+                    <a class="glass-card cert-card" data-category="web" href="./diplomas de desarrollo/diploma-react-vite-tailwindcss.pdf" target="_blank" rel="noopener noreferrer">
+                        <div class="cert-icon"><i class="fa-brands fa-react"></i></div>
+                        <div class="cert-body">
+                            <span class="cert-cat">Frontend &amp; Web</span>
+                            <h4>React.js con Vite y Tailwind CSS</h4>
+                        </div>
+                        <span class="cert-open"><i class="fa-solid fa-file-pdf"></i></span>
+                    </a>
+
+                    <a class="glass-card cert-card" data-category="web" href="./diplomas de desarrollo/diploma-react.pdf" target="_blank" rel="noopener noreferrer">
+                        <div class="cert-icon"><i class="fa-brands fa-react"></i></div>
+                        <div class="cert-body">
+                            <span class="cert-cat">Frontend &amp; Web</span>
+                            <h4>Curso de React.js</h4>
+                        </div>
+                        <span class="cert-open"><i class="fa-solid fa-file-pdf"></i></span>
+                    </a>
+
+                    <a class="glass-card cert-card" data-category="web" href="./diplomas de desarrollo/diploma-frontend-developer-practico.pdf" target="_blank" rel="noopener noreferrer">
+                        <div class="cert-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                        <div class="cert-body">
+                            <span class="cert-cat">Frontend &amp; Web</span>
+                            <h4>Práctico de Frontend Developer</h4>
+                        </div>
+                        <span class="cert-open"><i class="fa-solid fa-file-pdf"></i></span>
+                    </a>
+
+                    <a class="glass-card cert-card" data-category="web" href="./diplomas de desarrollo/diploma-frontend-developer.pdf" target="_blank" rel="noopener noreferrer">
+                        <div class="cert-icon"><i class="fa-solid fa-code"></i></div>
+                        <div class="cert-body">
+                            <span class="cert-cat">Frontend &amp; Web</span>
+                            <h4>Frontend Developer</h4>
+                        </div>
+                        <span class="cert-open"><i class="fa-solid fa-file-pdf"></i></span>
+                    </a>
+
+                    <a class="glass-card cert-card" data-category="web" href="./diplomas de desarrollo/diploma-javascript-practico.pdf" target="_blank" rel="noopener noreferrer">
+                        <div class="cert-icon"><i class="fa-brands fa-js"></i></div>
+                        <div class="cert-body">
+                            <span class="cert-cat">Frontend &amp; Web</span>
+                            <h4>JavaScript Práctico</h4>
+                        </div>
+                        <span class="cert-open"><i class="fa-solid fa-file-pdf"></i></span>
+                    </a>
+
+                    <a class="glass-card cert-card" data-category="web" href="./diplomas de desarrollo/diploma-basico-javascript.pdf" target="_blank" rel="noopener noreferrer">
+                        <div class="cert-icon"><i class="fa-brands fa-js"></i></div>
+                        <div class="cert-body">
+                            <span class="cert-cat">Frontend &amp; Web</span>
+                            <h4>JavaScript Básico</h4>
+                        </div>
+                        <span class="cert-open"><i class="fa-solid fa-file-pdf"></i></span>
+                    </a>
+
+                    <a class="glass-card cert-card" data-category="web" href="./diplomas de desarrollo/diploma-mobile-first.pdf" target="_blank" rel="noopener noreferrer">
+                        <div class="cert-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                        <div class="cert-body">
+                            <span class="cert-cat">Frontend &amp; Web</span>
+                            <h4>Responsive Design: Maquetación Mobile First</h4>
+                        </div>
+                        <span class="cert-open"><i class="fa-solid fa-file-pdf"></i></span>
+                    </a>
+
+                    <a class="glass-card cert-card" data-category="web" href="./diplomas de desarrollo/diploma-css-grid.pdf" target="_blank" rel="noopener noreferrer">
+                        <div class="cert-icon"><i class="fa-brands fa-css3-alt"></i></div>
+                        <div class="cert-body">
+                            <span class="cert-cat">Frontend &amp; Web</span>
+                            <h4>CSS Grid Básico</h4>
+                        </div>
+                        <span class="cert-open"><i class="fa-solid fa-file-pdf"></i></span>
+                    </a>
+
+                    <a class="glass-card cert-card" data-category="web" href="./diplomas de desarrollo/diploma-html-practico.pdf" target="_blank" rel="noopener noreferrer">
+                        <div class="cert-icon"><i class="fa-brands fa-html5"></i></div>
+                        <div class="cert-body">
+                            <span class="cert-cat">Frontend &amp; Web</span>
+                            <h4>HTML y CSS Práctico</h4>
+                        </div>
+                        <span class="cert-open"><i class="fa-solid fa-file-pdf"></i></span>
+                    </a>
+
+                    <a class="glass-card cert-card" data-category="web" href="./diplomas de desarrollo/diploma-html-css.pdf" target="_blank" rel="noopener noreferrer">
+                        <div class="cert-icon"><i class="fa-brands fa-html5"></i></div>
+                        <div class="cert-body">
+                            <span class="cert-cat">Frontend &amp; Web</span>
+                            <h4>Definitivo de HTML y CSS</h4>
+                        </div>
+                        <span class="cert-open"><i class="fa-solid fa-file-pdf"></i></span>
+                    </a>
+
+                    <!-- Programación & Datos -->
+                    <a class="glass-card cert-card" data-category="prog" href="./diplomas de desarrollo/diploma-pandas-numpy.pdf" target="_blank" rel="noopener noreferrer">
+                        <div class="cert-icon"><i class="fa-solid fa-chart-line"></i></div>
+                        <div class="cert-body">
+                            <span class="cert-cat">Programación &amp; Datos</span>
+                            <h4>Manipulación y Transformación de Datos con Pandas y NumPy</h4>
+                        </div>
+                        <span class="cert-open"><i class="fa-solid fa-file-pdf"></i></span>
+                    </a>
+
+                    <a class="glass-card cert-card" data-category="prog" href="./diplomas de desarrollo/diploma-python.pdf" target="_blank" rel="noopener noreferrer">
+                        <div class="cert-icon"><i class="fa-brands fa-python"></i></div>
+                        <div class="cert-body">
+                            <span class="cert-cat">Programación &amp; Datos</span>
+                            <h4>Fundamentos de Python</h4>
+                        </div>
+                        <span class="cert-open"><i class="fa-solid fa-file-pdf"></i></span>
+                    </a>
+
+                    <a class="glass-card cert-card" data-category="prog" href="./diplomas de desarrollo/diplomaC.pdf" target="_blank" rel="noopener noreferrer">
+                        <div class="cert-icon"><i class="fa-solid fa-terminal"></i></div>
+                        <div class="cert-body">
+                            <span class="cert-cat">Programación &amp; Datos</span>
+                            <h4>Fundamentos de C++</h4>
+                        </div>
+                        <span class="cert-open"><i class="fa-solid fa-file-pdf"></i></span>
+                    </a>
+
+                    <a class="glass-card cert-card" data-category="prog" href="./diplomas de desarrollo/diplomaPHP.pdf" target="_blank" rel="noopener noreferrer">
+                        <div class="cert-icon"><i class="fa-brands fa-php"></i></div>
+                        <div class="cert-body">
+                            <span class="cert-cat">Programación &amp; Datos</span>
+                            <h4>Fundamentos de PHP</h4>
+                        </div>
+                        <span class="cert-open"><i class="fa-solid fa-file-pdf"></i></span>
+                    </a>
+
+                    <a class="glass-card cert-card" data-category="prog" href="./diplomas de desarrollo/diploma-pensamiento-logico-estructuras.pdf" target="_blank" rel="noopener noreferrer">
+                        <div class="cert-icon"><i class="fa-solid fa-diagram-project"></i></div>
+                        <div class="cert-body">
+                            <span class="cert-cat">Programación &amp; Datos</span>
+                            <h4>Funciones y Estructuras de Control</h4>
+                        </div>
+                        <span class="cert-open"><i class="fa-solid fa-file-pdf"></i></span>
+                    </a>
+
+                    <!-- Móvil & Entorno -->
+                    <a class="glass-card cert-card" data-category="mobile" href="./diplomas de desarrollo/diploma-kotlin.pdf" target="_blank" rel="noopener noreferrer">
+                        <div class="cert-icon"><i class="fa-brands fa-android"></i></div>
+                        <div class="cert-body">
+                            <span class="cert-cat">Móvil &amp; Entorno</span>
+                            <h4>Kotlin desde Cero</h4>
+                        </div>
+                        <span class="cert-open"><i class="fa-solid fa-file-pdf"></i></span>
+                    </a>
+
+                    <a class="glass-card cert-card" data-category="mobile" href="./diplomas de desarrollo/diploma-interfaces-android.pdf" target="_blank" rel="noopener noreferrer">
+                        <div class="cert-icon"><i class="fa-brands fa-android"></i></div>
+                        <div class="cert-body">
+                            <span class="cert-cat">Móvil &amp; Entorno</span>
+                            <h4>Interfaces en Android Studio</h4>
+                        </div>
+                        <span class="cert-open"><i class="fa-solid fa-file-pdf"></i></span>
+                    </a>
+
+                    <a class="glass-card cert-card" data-category="mobile" href="./diplomas de desarrollo/diploma-appInventor.pdf" target="_blank" rel="noopener noreferrer">
+                        <div class="cert-icon"><i class="fa-solid fa-mobile-retro"></i></div>
+                        <div class="cert-body">
+                            <span class="cert-cat">Móvil &amp; Entorno</span>
+                            <h4>Desarrollo Móvil con App Inventor</h4>
+                        </div>
+                        <span class="cert-open"><i class="fa-solid fa-file-pdf"></i></span>
+                    </a>
+
+                    <a class="glass-card cert-card" data-category="mobile" href="./diplomas de desarrollo/diploma-configuracion-windows.pdf" target="_blank" rel="noopener noreferrer">
+                        <div class="cert-icon"><i class="fa-brands fa-windows"></i></div>
+                        <div class="cert-body">
+                            <span class="cert-cat">Móvil &amp; Entorno</span>
+                            <h4>Configuración de Entorno en Windows</h4>
+                        </div>
+                        <span class="cert-open"><i class="fa-solid fa-file-pdf"></i></span>
+                    </a>
+
+                    <!-- Inglés -->
+                    <a class="glass-card cert-card" data-category="english" href="./Diplomas de Ingles/diploma-estrategias-ingles.pdf" target="_blank" rel="noopener noreferrer">
+                        <div class="cert-icon"><i class="fa-solid fa-language"></i></div>
+                        <div class="cert-body">
+                            <span class="cert-cat">Inglés</span>
+                            <h4>Strategies to Learn English</h4>
+                        </div>
+                        <span class="cert-open"><i class="fa-solid fa-file-pdf"></i></span>
+                    </a>
+
+                    <a class="glass-card cert-card" data-category="english" href="./Diplomas de Ingles/diploma-ingles-principiantes.pdf" target="_blank" rel="noopener noreferrer">
+                        <div class="cert-icon"><i class="fa-solid fa-language"></i></div>
+                        <div class="cert-body">
+                            <span class="cert-cat">Inglés</span>
+                            <h4>English for Beginners</h4>
+                        </div>
+                        <span class="cert-open"><i class="fa-solid fa-file-pdf"></i></span>
+                    </a>
+
+                    <a class="glass-card cert-card" data-category="english" href="./Diplomas de Ingles/diploma-ingles-basico-principiantes.pdf" target="_blank" rel="noopener noreferrer">
+                        <div class="cert-icon"><i class="fa-solid fa-comments"></i></div>
+                        <div class="cert-body">
+                            <span class="cert-cat">Inglés</span>
+                            <h4>Short and Common Conversations</h4>
+                        </div>
+                        <span class="cert-open"><i class="fa-solid fa-file-pdf"></i></span>
+                    </a>
+
+                    <a class="glass-card cert-card" data-category="english" href="./Diplomas de Ingles/diploma-taller-descripciones-personales.pdf" target="_blank" rel="noopener noreferrer">
+                        <div class="cert-icon"><i class="fa-solid fa-user-pen"></i></div>
+                        <div class="cert-body">
+                            <span class="cert-cat">Inglés</span>
+                            <h4>Personal Descriptions Workshop</h4>
+                        </div>
+                        <span class="cert-open"><i class="fa-solid fa-file-pdf"></i></span>
+                    </a>
+
+                    <a class="glass-card cert-card" data-category="english" href="./Diplomas de Ingles/diploma-presente-simple-vocabulario-comun.pdf" target="_blank" rel="noopener noreferrer">
+                        <div class="cert-icon"><i class="fa-solid fa-book-open"></i></div>
+                        <div class="cert-body">
+                            <span class="cert-cat">Inglés</span>
+                            <h4>Present Simple and Common Vocabulary</h4>
+                        </div>
+                        <span class="cert-open"><i class="fa-solid fa-file-pdf"></i></span>
+                    </a>
+
+                    <a class="glass-card cert-card" data-category="english" href="./Diplomas de Ingles/diploma-taller-elementos-trabajo.pdf" target="_blank" rel="noopener noreferrer">
+                        <div class="cert-icon"><i class="fa-solid fa-briefcase"></i></div>
+                        <div class="cert-body">
+                            <span class="cert-cat">Inglés</span>
+                            <h4>Work Elements Workshop</h4>
+                        </div>
+                        <span class="cert-open"><i class="fa-solid fa-file-pdf"></i></span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACTO -->
+        <section class="section contact-section" id="contacto">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-kicker">06 // CONECTEMOS</span>
+                    <h2 class="section-title">Contacto Directo</h2>
+                    <p class="section-subtitle">
+                        ¿Tienes un proyecto, una vacante o una idea para construir juntos? Escríbeme y conversemos.
+                    </p>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="glass-card contact-card reveal">
+                        <div class="card-icon"><i class="fa-solid fa-phone"></i></div>
+                        <h3>Teléfonos</h3>
+                        <div class="contact-values">
+                            <div class="copy-row">
+                                <a href="tel:+573128647085">+57 312 864 7085</a>
+                                <button type="button" class="copy-btn" data-copy="+57 312 864 7085" title="Copiar teléfono" aria-label="Copiar +57 312 864 7085">
+                                    <i class="fa-regular fa-copy"></i>
+                                </button>
+                            </div>
+                            <div class="copy-row">
+                                <a href="tel:+573022206602">+57 302 220 6602</a>
+                                <button type="button" class="copy-btn" data-copy="+57 302 220 6602" title="Copiar teléfono" aria-label="Copiar +57 302 220 6602">
+                                    <i class="fa-regular fa-copy"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="glass-card contact-card reveal">
+                        <div class="card-icon"><i class="fa-solid fa-envelope"></i></div>
+                        <h3>Correo Electrónico</h3>
+                        <div class="contact-values">
+                            <div class="copy-row">
+                                <a href="mailto:wilmarraga@gmail.com">wilmarraga@gmail.com</a>
+                                <button type="button" class="copy-btn" data-copy="wilmarraga@gmail.com" title="Copiar correo" aria-label="Copiar correo electrónico">
+                                    <i class="fa-regular fa-copy"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="glass-card contact-card reveal">
+                        <div class="card-icon"><i class="fa-solid fa-globe"></i></div>
+                        <h3>Página Web</h3>
+                        <div class="contact-values">
+                            <div class="copy-row">
+                                <a href="https://hojadevidawilmarr.netlify.app/" target="_blank" rel="noopener noreferrer">hojadevidawilmarr.netlify.app</a>
+                                <button type="button" class="copy-btn" data-copy="https://hojadevidawilmarr.netlify.app/" title="Copiar enlace" aria-label="Copiar enlace de página web">
+                                    <i class="fa-regular fa-copy"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-cta-banner glass-card reveal">
+                    <div>
+                        <h3>¿Prefieres una respuesta rápida?</h3>
+                        <p>Escríbeme directamente por WhatsApp o conecta conmigo en LinkedIn y GitHub.</p>
+                    </div>
+                    <div class="contact-cta-actions">
+                        <a href="https://api.whatsapp.com/send?phone=573128647085&text=Hola%20Wilmar,%20vi%20tu%20hoja%20de%20vida%20y%20me%20gustar%C3%ADa%20contactarte." target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                            <i class="fa-brands fa-whatsapp"></i>
+                            <span>WhatsApp</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/wilmar-alonso-ramirez-garcia/" target="_blank" rel="noopener noreferrer" class="btn btn-glass">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                            <span>LinkedIn</span>
+                        </a>
+                        <a href="https://github.com/wilmarraga1" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                            <i class="fa-brands fa-github"></i>
+                            <span>GitHub</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>© 2026 <strong>Wilmar Ramírez</strong> · Desarrollador de Software · Bello, Antioquia, Colombia.</p>
+            <a href="#inicio" class="back-to-top" aria-label="Volver arriba">
+                <span>Subir</span>
+                <i class="fa-solid fa-arrow-up"></i>
+            </a>
         </div>
-    </section>
-    <section class="habilidades" id="habilidades">
-        <div class="contenido-seccion">
-            <h2 class="titulo-section">Mis Habilidades</h2>
-            <div class="fila">
-                <div class="col">
-                    <span></span>
-                    <!-- https://fontawesome.com -->
-                    <div class="cont-barra">
-                        <div class="barra" id="html">
-                            <a class="int-barra" href=""  target="_blank"></a>
-                        </div>
-                        <span></span>
-                    </div>
-                </div>
-                <div class="col">
-                    <span>ASISTENTE EN DESARROLLO DE SOFTWARE</span>
-                    <br>
-                    <i class="fa-brands fa-html5"></i>
-                    <i class="fa-brands fa-css3"></i>
-                    <i class="fa-brands fa-js"></i>
-                    <i class="fa-brands fa-android"></i>
-                    <i class="fa-brands fa-react"></i>
-                    <i class="fa-brands fa-python"></i>
-                    <div class="cont-barra">
-                        <div class="barra" id="javascript">
-                            <a class="int-barra" href="./image/DiplomaDesarroloDeSoftware.jpg"  target="_blank">Diploma</a> 
-                        </div>
-                        <span></span>
-                    </div>
-                </div>
-                <div class="col">
-                    <span></span>
-                    <div class="cont-barra">
-                        <div class="barra" id="">
-                            <a class="int-barra"href=""  target="_blank"></a> 
-                        </div> 
-                        <span></span>
-                    </div>
-                </div>
-            </div>
-            <h3>He hecho los cursos en </h3>
-            <div class="fila">
-                <div class="col">
-                    <span>HTML/CSS</span>
-                    <!-- https://fontawesome.com -->
-                    <i class="fa-brands fa-html5"></i>
-                    <i class="fa-brands fa-css3"></i>
-                    <div class="cont-barra">
-                        <div class="barra" id="html">
-                            <a class="int-barra" href="./diplomas de desarrollo/diploma-html-css.pdf"  target="_blank">Diploma</a>
-                            
-                        </div>
-                        <span></span>
-                    </div>
-                    
-                </div>
-                <div class="col">
-                    <span>JAVASCRIPT BASÍCO</span>
-                    <i class="fa-brands fa-js"></i>
-                    <div class="cont-barra">
-                        <div class="barra" id="javascript">
-                            <a class="int-barra" href="./diplomas de desarrollo/diploma-basico-javascript.pdf"  target="_blank">Diploma</a> 
-                        </div>
-                        <span></span>
-                    </div>
-                </div>
-                <div class="col">
-                    <span>STRATEGIES TO LEARN ENGLISH</span>
-                    <div class="cont-barra">
-                        <div class="barra" id="javascript">
-                            <a class="int-barra"href="./Diplomas de Ingles/diploma-estrategias-ingles.pdf"  target="_blank">Diploma</a> 
-                        </div> 
-                        <span></span>
-                    </div>
-                </div>
-            </div>
-            <div class="fila">
-                <div class="col">
-                    <span>HTML Y CSS PRACTICO </span>
-                    <i class="fa-brands fa-html5"></i>
-                    <i class="fa-brands fa-css3"></i>
-                    <div class="cont-barra">
-                        <div class="barra" id="html">
-                            <a class="int-barra" href="./diplomas de desarrollo/diploma-html-practico.pdf"  target="_blank">Diploma</a>
-                        </div>
-                        <span></span>
-                    </div>
-                    
-                </div>
-                <div class="col">
-                    <span>JAVASCRIPT PRACTICO</span>
-                    <i class="fa-brands fa-js"></i>
-                    <div class="cont-barra">
-                        <div class="barra" id="javascript">
-                            <a class="int-barra"href="./diplomas de desarrollo/diploma-javascript-practico.pdf"  target="_blank">Diploma</a>
-                        </div>
-                        <span></span>
-                    </div>
-                </div>
-                <div class="col">
-                    <span>FOR BEGINNERS</span>
-                    <div class="cont-barra">
-                        <div class="barra" id="javascript">
-                            <a class="int-barra"href="./Diplomas de Ingles/diploma-ingles-principiantes.pdf"  target="_blank">Diploma</a>
-                        </div>
-                        <span></span>
-                    </div>
-                </div>
-            </div>
-            <div class="fila">
-                <div class="col">
-                    <span>FRONTEND DEVELOPER</span>
+    </footer>
 
-                    <div class="cont-barra">
-                        <div class="barra" id="html">
-                            <a class="int-barra"href="./diplomas de desarrollo/diploma-frontend-developer.pdf"  target="_blank">Diploma</a>
-                        </div>
-                        <span></span>
-                    </div>
-                    
-                </div>
-                <div class="col">
-                    <span>PRÁCTICO FRONTEND DEVELOPER</span>
-                    <div class="cont-barra">
-                        <div class="barra" id="javascript">
-                            <a class="int-barra"href="./diplomas de desarrollo/diploma-frontend-developer-practico.pdf"  target="_blank">Diploma</a>
-                        </div>
-                        <span></span>
-                    </div>
-                </div>
-                <div class="col">
-                    <span>SHORT AND COMMON CONVERSATIONS</span>
-                    <div class="cont-barra">
-                        <div class="barra" id="javascript">
-                            <a class="int-barra"href="./Diplomas de Ingles/diploma-ingles-principiantes.pdf"  target="_blank">Diploma</a>
-                        </div>
-                        <span></span>
-                    </div>
-                </div>
-            </div>
-            <div class="fila">
-                <div class="col">
-                    <span>CSS GRID BÁSICO</span>
-                   
-                    <i class="fa-brands fa-css3" ></i>
-                    <div class="cont-barra">
-                        <div class="barra" id="html">
-                            <a class="int-barra"href="./diplomas de desarrollo/diploma-css-grid.pdf"  target="_blank">Diploma</a>
-                        </div>
-                        <span></span>
-                    </div>
-                </div>
-                <div class="col">
-                    <span>RESPONSIVE DESING: MAQUETACION MOBILE FIRST</span>
-                    <div class="cont-barra">
-                        <div class="barra" id="javascript">
-                            <a class="int-barra"href="./diplomas de desarrollo/diploma-mobile-first.pdf"  target="_blank">Diploma</a>
-                        </div>
-                        <span></span>
-                    </div>
-                </div>
-                <div class="col">
-                    <span>PERSONAL DESCRIPTIONS</span>
-                    <div class="cont-barra">
-                        <div class="barra" id="javascript">
-                            <a class="int-barra"href="./Diplomas de Ingles/diploma-taller-descripciones-personales.pdf"  target="_blank">Diploma</a>
-                        </div>
-                        <span></span>
-                    </div>
-                </div>
-            </div>
-            <div class="fila">
-                <div class="col">
-                    <span>FUNCIONES Y ESTRUTURAS DE CONTROL</span>
-                    <div class="cont-barra">
-                        <div class="barra" id="html">
-                            <a class="int-barra"href="./diplomas de desarrollo/diploma-pensamiento-logico-estructuras.pdf"  target="_blank">Diploma</a>
-                        </div>
-                        <span></span>
-                    </div>
-                    
-                </div>
-                <div class="col">
-                    <span>PRESENT SIMPLE AND COMMON VOCABULARY</span>
-                    <div class="cont-barra">
-                        <div class="barra" id="javascript">
-                            <a class="int-barra"href="Diplomas de Ingles/diploma-presente-simple-vocabulario-comun.pdf" target="_blank" >Diploma</a>
-                        </div>
-                        <span></span>
-                    </div>
-                </div>
-                <div class="col">
-                    <span>WORK ELEMENTS</span>
-                    <div class="cont-barra">
-                        <div class="barra" id="javascript">
-                            <a class="int-barra"href="./Diplomas de Ingles/diploma-taller-elementos-trabajo.pdf" target="_blank" >Diploma</a>
-                        </div>
-                        <span></span>
-                    </div>
-                </div>
-            </div>
-            <div class="fila">
-                <div class="col">
-                    <span>INTERFACES DE ANDROID STUDIO</span>
-                    <i class="fa-brands fa-android"></i>
-                    <div class="cont-barra">
-                        <div class="barra" id="html">
-                            <a class="int-barra"href="./diplomas de desarrollo/diploma-interfaces-android.pdf"  target="_blank">Diploma</a>
-                        </div>
-                        <span></span>
-                    </div>
-                    
-                </div>
-                <div class="col">
-                    <span>CONFIGURACION DE ENTORNO EN WINDOWS</span>
-                    <div class="cont-barra">
-                        <div class="barra" id="javascript">
-                            <a class="int-barra"href="./diplomas de desarrollo/diploma-configuracion-windows.pdf" target="_blank" >Diploma</a>
-                        </div>
-                        <span></span>
-                    </div>
-                </div>
-                <div class="col">
-                    <span>REACT J.S</span>
-                    <i class="fa-brands fa-react"></i>
-                    <div class="cont-barra">
-                        <div class="barra" id="javascript">
-                            <a class="int-barra"href="./diplomas de desarrollo/diploma-react.pdf" target="_blank" >Diploma</a>
-                        </div>
-                        <span></span>
-                    </div>
-                </div>
-            </div>
-            <div class="fila">
-                <div class="col">
-                    <span>FUNDAMENTOS DE PHYTHON</span>
-                    
-                    <i class="fa-brands fa-python"></i>
-                    <div class="cont-barra">
-                        <div class="barra" id="html">
-                            <a class="int-barra"href="./diplomas de desarrollo/diploma-python.pdf"  target="_blank">Diploma</a>
-                        </div>
-                        <span></span>
-                    </div>
-                    
-                </div>
-                <div class="col">
-                    <span>KOTLIN DESDE CERO</span>
-                    <i class="fa-brands fa-android"></i>
-                    <div class="cont-barra">
-                        <div class="barra" id="javascript">
-                            <a class="int-barra"href="./diplomas de desarrollo/diploma-kotlin.pdf" target="_blank" >Diploma</a>
-                        </div>
-                        <span></span>
-                    </div>
-                </div>
-                <div class="col">
-                    <span>REACT VITE TAILWINDCSS</span>
-                    <i class="fa-brands fa-react"></i>
-                    
-                    <div class="cont-barra">
-                        <div class="barra" id="javascript">
-                            <a class="int-barra"href="./diplomas de desarrollo/diploma-react-vite-tailwindcss.pdf" target="_blank" >Diploma</a>
-                        </div>
-                        <span></span>
-                    </div>
-                </div>
-            </div>
-            <div class="fila">
-                <div class="col">
-                    <span>FUNDAMENTOS C++</span>
-                    
-                    <i class="fa-brands fa-c"></i>
-                    <div class="cont-barra">
-                        <div class="barra" id="html">
-                            <a class="int-barra"href="./diplomas de desarrollo/diplomaC.pdf"  target="_blank">Diploma</a>
-                        </div>
-                        <span></span>
-                    </div>
-                    
-                </div>
-                <div class="col">
-                    <span>FUNDAMENTOS DE PHP</span>
-                    <i class="fa-brands fa-php"></i>
-                    <div class="cont-barra">
-                        <div class="barra" id="javascript">
-                            <a class="int-barra"href="./diplomas de desarrollo/diplomaPHP.pdf" target="_blank" >Diploma</a>
-                        </div>
-                        <span></span>
-                    </div>
-                </div>
-               
-            </div>
-        </div>
-    </section>
-    
-    <!-- proyectos -->
-    <section class="habilidades" id="proyectos">
-        <div class="contenido-seccion">
-           
-            <h3>He hecho los Proyectos  </h3>
-            <hr>
-            <div class="fila">
-                <div class="col">
-                    <span>INVENTARIo</span>
-                    <!-- https://fontawesome.com -->
-                    <i class="fa-brands fa-html5"></i>
-                    <i class="fa-brands fa-css3"></i>
-                    <i class="fa-brands fa-js"></i>
-                    <i class="fa-solid fa-file-excel"></i>
-                    <div class="cont-barra">
-                        <div class="barra" id="html">
-                            <a class="int-barra" href="https://inventarionivel16s.netlify.app/"  target="_blank">Inventario</a> 
-                        </div>
-                        <span></span>
-                    </div>
-                </div>
-                <br>
-                <div class="col">
-                    <span>TIENDA ONLINE</span>
-                    <i class="fa-brands fa-html5"></i>
-                    <i class="fa-brands fa-css3"></i>
-                    <i class="fa-brands fa-js"></i>
-                    
-                    <div class="cont-barra">
-                        <div class="barra" id="javascript">
-                            <a class="int-barra" href="https://tiendaejemplo1.netlify.app/"  target="_blank">Tienda</a> 
-                        </div>
-                        <span></span>
-                    </div>
-                </div>
-                <br>
-                <div class="col">
-                    <span>REGISTRO ALEATORIO</span>
-                     <i class="fa-brands fa-html5"></i>
-                    <i class="fa-brands fa-css3"></i>
-                    <i class="fa-brands fa-js"></i>
-                    <i class="fa-solid fa-file-excel"></i>
-                    <i class="fa-solid fa-database"></i>
-                    <div class="cont-barra">
-                        <div class="barra" id="javascript">
-                            <a class="int-barra"href="https://registroaleatoriodieciceis.netlify.app/"  target="_blank">Registro</a> 
-                        </div> 
-                        <span></span>
-                    </div>
-                </div>
+    <!-- Toast de confirmación al copiar -->
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-            </div>
-            
-            
-            <br>
-            <div class="fila">
-                <div class="col">
-                    <span>CONVERTIDOR DE MONEDAS</span>
-                     <i class="fa-brands fa-html5"></i>
-                    <i class="fa-brands fa-css3"></i>
-                    <i class="fa-brands fa-js"></i>
-                    
-                    <div class="cont-barra">
-                        <div class="barra" id="javascript">
-                            <a class="int-barra"href="https://convertidormonedaswilmar.netlify.app/"  target="_blank">Convertidor</a> 
-                        </div> 
-                        <span></span>
-                    </div>
-                </div>
-                <br>
-                <div class="col">
-                    <span>RESTAURANTE</span>
-                     <i class="fa-brands fa-html5"></i>
-                    <i class="fa-brands fa-css3"></i>
-                    <i class="fa-brands fa-js"></i>
-                    
-                    <div class="cont-barra">
-                        <div class="barra" id="javascript">
-                            <a class="int-barra"href="https://restaurantetugestion.netlify.app/"  target="_blank">Restaurante</a> 
-                        </div> 
-                        <span></span>
-                    </div>
-                </div>
-                <div class="col">
-                    <span></span>
-                    <div class="cont-barra">
-                        <div class="barra" id="javascript">
-                            <a class="int-barra"href=""  target="_blank"></a> 
-                        </div> 
-                        <span></span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section class="resumen" id="resumen">
-        <div class="contenido-seccion">
-            <h2 class="titulo-seccion">Resumen</h2>
-            <h3>Mi preparacion y experiencia</h3>
-            <div class="info">
-                <div class="col">
-                    <span class="titulo">Educacion</span>
-                    <table>
-                        <tr>
-                            <td class="datos">
-                                <h3>1993-1999</h3>
-                            </td>
-                            <td rowspan="2" class="descripcion">
-                                Bachiller Academico con enfasis en Artes Graficas y Artes Aplicadas Ubicado en el munocipio de Bello (Antioquia).
-                            </td>
-                        </tr>
-                        <tr>
-                            <td>
-                                <h4>Bachiller Academico</h4>
-                                <h3>Colegio Santa Catalina</h3>
-                                <span class="promedio">8.0 PG</span>
-                            </td>
-                        </tr>
-                    </table>
-                    <table>
-                        <tr>
-                            <td class="datos">
-                                <h3>2024 Finalizado</h3>
-                            </td>
-                            <td rowspan="2" class="descripcion">
-                                Tecnico laboral en desarrollo de software y un fuerte deseo de aprender y crecer en el campo de la informatica. Motivado para aportar mis conocimientos y habilidades a proyectos desafiantes.
-                            </td>
-                        </tr>
-                        <tr>
-                            <td>
-                                <h4>Tecnico Laboral en Desarrollo de Sofware</h4>
-                                <h3>CESDE & PLATZI</h3>
-                                <span class="promedio">4.9</span>
-                            </td>
-                        </tr>
-                    </table>
-                    <table>
-                        <tr>
-                            <td class="datos">
-                                <h3>2026 En Proceso</h3>
-                            </td>
-                            <td rowspan="2" class="descripcion">
-                                Ingeniería y desarrollo de software , Arquitectura de sistemas y soluciones tecnológicas ,Ciencia de datos e inteligencia artificial, Ciberseguridad y calidad del software ,
-                                Docencia e investigación aplicada.
-                            </td>
-                        </tr>
-                        <tr>
-                            <td>
-                                <h4>Ingenieria de Sofware</h4>
-                                <h3>IU Bello</h3>
-                                <span class="promedio"></span>
-                            </td>
-                        </tr>
-                    </table>
-                </div>
-
-                <div class="col">
-                    <span class="titulo">Experiencia Laboral</span>
-                    <table>
-                        <tr>
-                            <td class="datos">
-                                <h3>4 Años</h3>
-                            </td>
-                            <td rowspan="2" class="descripcion">
-                                Experiencia en ensamble de autopartes de carros , almacenaciento de matirias primas para la elavoracion de partes de carros y motos ,manejo y cuidado de invetarios de la compañia y apoyar con el manejo de la montacarga.
-                            </td>
-                        </tr>
-                        <tr>
-                            <td>
-                                <h4>C.I. Colauto</h4>
-                                <h3>Esamblador,Ax.de Inventarios, Almacenista</h3>
-                            </td>
-                        </tr>
-                    </table>
-                    <table>
-                        <tr>
-                            <td class="datos">
-                                <h3>6 Años</h3>
-                            </td>
-                            <td rowspan="2" class="descripcion">
-                                Realizar la la recepcion y almacenamiento de las materias primas de la compañia con montacarga, elevador  y estivadores electricos , realizar operaciones loguisticas de ella como reempaque entre otras .
-                            </td>
-                        </tr>
-                        <tr>
-                            <td>
-                                <h4>Operario de Almacen y Montagarguista</h4>
-                                <h3>Industrias Haceb</h3>
-                            </td>
-                        </tr>
-                    </table>
-                </div>
-            </div>
-        </div>
-      
-    </section>
-
-
-    
-
-    <section class="contacto" id="contacto">
-        <div class="contenido-seccion">
-            <h2 class="titulo-seccion">Contacto</h2>
-            <h3>Ponte en contacto ahora mismo!</h3>
-            <div class="fila">
-                <div class="col">
-                    <h2>
-                        <i class="fa-solid fa-phone"></i>Telefono
-                    </h2>
-                    <span class="info-contacto" >+057 3128647085</span>     Ó <br>
-                    <span class="info-contacto">+057 3022206602</span>
-                </div>
-                <div class="col">
-                    <h2>
-                        <i class="fa-solid fa-envelope"></i>Correo
-                    </h2>
-                    <span class="info-contacto">wilmarraga@gmail.com</span>
-                </div>
-                <div class="col">
-                    <h2>
-                        <i class="fa-solid fa-globe">
-                            <a href="https://hojadevidawilmarr.netlify.app/"></a></i>Pagina Wed
-                        </h2>
-                        <span class="info-contacto">https://hojadevidawilmarr.netlify.app/</span>
-                </div>
-            </div>
-        </div>
-
-        <br>
-        <br>
-        <hr>
-        © 2026 Wilmar Ramírez
-    </section>
     <script src="app.js"></script>
-
-
-
-
-
 </body>
+
 </html>
